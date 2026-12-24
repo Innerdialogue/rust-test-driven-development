@@ -1,0 +1,10 @@
+[package]
+name = "tdd_a_window_red"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tdd_a_window"
+
+[dependencies]

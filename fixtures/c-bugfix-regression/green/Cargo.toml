@@ -1,0 +1,10 @@
+[package]
+name = "tdd_c_truncate_green"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tdd_c_truncate"
+
+[dependencies]

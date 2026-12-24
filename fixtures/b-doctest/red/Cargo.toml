@@ -1,0 +1,10 @@
+[package]
+name = "tdd_b_initials_red"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tdd_b_initials"
+
+[dependencies]
